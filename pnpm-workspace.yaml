@@ -19,3 +19,6 @@ onlyBuiltDependencies:
 allowBuilds:
   '@parcel/watcher': true
   unrs-resolver: true
+
+minimumReleaseAgeExclude:
+  - sass@1.109.0
