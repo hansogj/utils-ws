@@ -73,7 +73,7 @@ pnpm-workspace monorepo (`pnpm-workspace.yaml` → `packages/*`) of independentl
 
 ## Lint / formatting
 
-- ESLint flat config (`eslint.config.mjs`) extends `airbnb-typescript/base`, `prettier`, and `@typescript-eslint/recommended`. Notable rule: `"arrow-body-style": ["error", "as-needed"]` — don't wrap single-expression arrows in braces+return.
+- ESLint 10 flat config (`eslint.config.mjs`) extends `typescript-eslint` recommended + `eslint-config-prettier`, with `eslint-plugin-import-x` for import rules. The rules formerly supplied by `eslint-config-airbnb-typescript/base` are inlined explicitly (airbnb-base itself was never in effect). Notable rule: `"arrow-body-style": ["error", "as-needed"]` — don't wrap single-expression arrows in braces+return.
 - Prettier config in `.prettierrc.json`. Run `pnpm run prettier:write` to format `packages/**/*.{ts,tsx,js,jsx}`.
 - `lint-staged` runs `eslint --fix` on staged TS/JS files.
 
