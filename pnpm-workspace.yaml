@@ -24,3 +24,5 @@ allowBuilds:
 
 minimumReleaseAgeExclude:
   - sass@1.109.0
+  - jsdom@31.3.0
+  - whatwg-url@17.3.2
