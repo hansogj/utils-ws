@@ -23,7 +23,6 @@ allowBuilds:
   '@parcel/watcher': true
   unrs-resolver: true
 
-minimumReleaseAgeExclude:
-  - sass@1.109.0
-  - jsdom@31.3.0
-  - whatwg-url@17.3.2
+# 7-day quarantine for new versions (minutes). npm-check-updates reads this too,
+# so `ncu` won't pick versions younger than this.
+minimumReleaseAge: 10080
